@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aetherion Realms - Fantasy City Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="start-screen">
+    <img id="logo" alt="Aetherion Realms">
+    <h1>Aetherion Realms</h1>
+    <p>Build your magical empire in a custom high fantasy world. Research arcane wonders, manage resources, and lead heroes through seasons and disasters.</p>
+    <h2>Choose your Race</h2>
+    <div id="races">
+      <button data-race="human">Human<br><small>+Gold, balanced</small></button>
+      <button data-race="elf">Elf<br><small>+Mana, research</small></button>
+      <button data-race="dwarf">Dwarf<br><small>+Stone/Crystals, sturdy</small></button>
+    </div>
+    <button id="start-btn" disabled>Begin Your Realm</button>
+  </div>
+  <div id="game" class="hidden">
+    <div id="ui-top">
+      <div id="resources"></div>
+      <div id="season">Season: Spring</div>
+      <div id="turn">Turn: 1</div>
+    </div>
+    <div id="main">
+      <canvas id="map" width="800" height="600"></canvas>
+      <div id="sidebar">
+        <h3>Buildings</h3>
+        <div id="build-palette"></div>
+        <h3>Research</h3>
+        <div id="research"></div>
+        <h3>Heroes</h3>
+        <div id="heroes"></div>
+        <button id="next-turn">Next Turn</button>
+      </div>
+    </div>
+    <div id="log"></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

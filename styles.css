@@ -1,0 +1,12 @@
+body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #1a1a2e; color: #eee; }
+#start-screen { text-align: center; padding: 40px; }
+#logo { max-width: 600px; border-radius: 10px; }
+#races button, #start-btn, #next-turn, .build-btn { margin: 10px; padding: 10px 20px; background: #4a4e69; color: white; border: none; border-radius: 5px; cursor: pointer; }
+#races button:hover, #start-btn:hover { background: #9a8c98; }
+.hidden { display: none; }
+#ui-top { display: flex; justify-content: space-around; background: #16213e; padding: 10px; }
+#main { display: flex; }
+#map { background: #0f3460; border: 2px solid #e94560; }
+#sidebar { width: 300px; padding: 10px; background: #1a1a2e; overflow-y: auto; height: 600px; }
+#log { height: 100px; background: #0f0f23; overflow-y: auto; padding: 10px; font-size: 0.9em; }
+.resource { display: inline-block; margin: 0 10px; }
